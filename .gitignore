@@ -35,6 +35,10 @@ local.properties
 node_modules/
 npm-debug.log
 yarn-error.log
+/.yarn/*
+!/.yarn/patches
+/ios/Pods/
+/ios/.xcode.env.local
 
 # BUCK
 buck-out/
