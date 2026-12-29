@@ -1,0 +1,18 @@
+diff --git a/android/build.gradle b/android/build.gradle
+index 6ff8e90f566cbf9f4ed6a1e50657239f126009d8..4b095b1aed63abc48be84b65b397e7a7facf62a1 100644
+--- a/android/build.gradle
++++ b/android/build.gradle
+@@ -74 +74 @@ dependencies {
+-    implementation 'com.facebook.react:react-native:+'
++    implementation 'com.facebook.react:react-android'
+@@ -76 +76 @@ dependencies {
+-    implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.4.1"
++    implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0"
+@@ -79,2 +79,2 @@ dependencies {
+-    implementation platform('com.google.firebase:firebase-bom:31.0.0')
+-    implementation 'com.google.firebase:firebase-messaging-ktx'
++    implementation platform('com.google.firebase:firebase-bom:35.3.0')
++    implementation 'com.google.firebase:firebase-messaging'
+@@ -83 +83 @@ dependencies {
+-    implementation 'com.amplifyframework:aws-push-notifications-pinpoint-common:2.5.0'
++    implementation 'com.amplifyframework:aws-push-notifications-pinpoint-common:2.43.0'
